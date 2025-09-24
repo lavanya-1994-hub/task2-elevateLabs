@@ -1,0 +1,51 @@
+.container{
+    background-color: #ffffff;
+    border-radius: 10px;
+    min-height: 100vh;
+}
+.heading{
+    font-weight: 700;
+    font-family: "Roboto";
+}
+.add-button{
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: blue;
+    color: #ffffff;
+    border-radius: 6px;
+}
+.complete-button{
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: blue;
+    color: #ffffff;
+    border-radius: 6px;
+}
+.delete-button{
+   font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: red;
+    color: #ffffff;
+    border-radius: 6px;
+}
+#listItems{
+    list-style-type: none;
+    margin: 10px;
+    background-color: grey;
+}
+
+#todoList li {
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+#todoList li.completed span {
+    text-decoration: line-through;
+    color: #777;
+}
